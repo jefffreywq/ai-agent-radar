@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/": "2026-11-23",
-    "https://manus.im/integrations/slack": "2026-11-23",
-    "https://manus.im/updates": "2026-11-23",
-    "https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/list": "2026-11-23",
-    "https://cloud.baidu.com/products/index.html": "2026-11-23",
     "https://api-docs.deepseek.com/updates/": "2026-11-24",
     "https://api-docs.deepseek.com/guides/build_a_chatbot/": "2026-11-24",
     "https://api-docs.deepseek.com/guides/thinking_mode/": "2026-11-24",
@@ -110,6 +105,10 @@
     "https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model": "2026-12-05",
     "https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/08/26/accelerating-frontier-transformation-reinvent-customer-engagement/": "2026-12-05",
     "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/": "2026-12-06",
-    "https://www.minimax.io/blog/finance-last-exam": "2026-12-06"
+    "https://www.minimax.io/blog/finance-last-exam": "2026-12-06",
+    "https://manus.im/integrations/slack": "2026-12-07",
+    "https://manus.im/updates": "2026-12-07",
+    "https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/list": "2026-12-07",
+    "https://cloud.baidu.com/products/index.html": "2026-12-07"
   }
 }

@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://mistral.ai/news/mistral-large-4-oss/": "2026-11-27",
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synthid-time-best-inventions/": "2026-11-27",
-    "https://www.minimax.io/blog/minimax-h3-family": "2026-11-27",
-    "https://mistral.ai/news/timestral/": "2026-11-27",
-    "https://cloud.baidu.com/product/qianfan_home/model_3.html": "2026-11-27",
     "https://github.blog/ai-and-ml/ai-is-rewriting-the-developer-career-ladder-heres-how-to-stand-out/": "2026-11-28",
     "https://www.kimi.com/en/blog/kimi-k3-1-pro": "2026-11-28",
     "https://www.minimax.io/news/minimax-speech-28": "2026-11-28",
@@ -106,6 +101,19 @@
     "https://www.zhipuai.cn/zh/research/164": "2026-12-10",
     "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/": "2026-12-10",
     "https://seed.bytedance.com/en/blog/seed-alignment-preparedness-team-looking-for-global-talents": "2026-12-10",
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/": "2026-12-10"
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/": "2026-12-10",
+    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/": "2026-12-11",
+    "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/": "2026-12-11",
+    "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/": "2026-12-11",
+    "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/": "2026-12-11",
+    "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/": "2026-12-11",
+    "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/": "2026-12-11",
+    "https://mistral.ai/news/mistral-large-4-oss/": "2026-12-11",
+    "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/": "2026-12-11",
+    "https://mistral.ai/news/timestral/": "2026-12-11",
+    "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/": "2026-12-11",
+    "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/": "2026-12-11",
+    "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/": "2026-12-11",
+    "https://cloud.baidu.com/product/qianfan_home/model_3.html": "2026-12-11"
   }
 }

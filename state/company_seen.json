@@ -1,13 +1,5 @@
 {
   "seen": {
-    "https://github.blog/ai-and-ml/ai-is-rewriting-the-developer-career-ladder-heres-how-to-stand-out/": "2026-11-28",
-    "https://www.kimi.com/en/blog/kimi-k3-1-pro": "2026-11-28",
-    "https://www.minimax.io/news/minimax-speech-28": "2026-11-28",
-    "https://agent.minimax.io/": "2026-11-28",
-    "https://platform.minimax.io/console/home": "2026-11-28",
-    "https://manus.im/models": "2026-11-28",
-    "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/10/29/accelerating-frontier-transformation-reshape-business-processes/": "2026-11-28",
-    "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/": "2026-11-28",
     "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/": "2026-11-29",
     "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/": "2026-11-29",
     "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction": "2026-11-30",
@@ -114,6 +106,12 @@
     "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/": "2026-12-11",
     "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/": "2026-12-11",
     "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/": "2026-12-11",
-    "https://cloud.baidu.com/product/qianfan_home/model_3.html": "2026-12-11"
+    "https://cloud.baidu.com/product/qianfan_home/model_3.html": "2026-12-11",
+    "https://www.kimi.com/en/blog/kimi-k3-1-pro": "2026-12-12",
+    "https://www.minimax.io/news/minimax-speech-28": "2026-12-12",
+    "https://agent.minimax.io/": "2026-12-12",
+    "https://platform.minimax.io/console/home": "2026-12-12",
+    "https://manus.im/models": "2026-12-12",
+    "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/10/29/accelerating-frontier-transformation-reshape-business-processes/": "2026-12-12"
   }
 }

@@ -1,11 +1,5 @@
 {
   "seen": {
-    "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction": "2026-11-30",
-    "https://seed.bytedance.com/en/models?view_from=homepage_tab": "2026-11-30",
-    "https://seed.bytedance.com/en/research?view_from=homepage_tab": "2026-11-30",
-    "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5": "2026-11-30",
-    "https://seed.bytedance.com/en/blog/from-speech-to-audio-creation-introducing-the-seed-audio-1-0-audio-creation-model": "2026-11-30",
-    "https://blogs.microsoft.com/blog/2026/09/16/microsofts-commitment-for-ai-in-education/": "2026-11-30",
     "https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review/": "2026-12-01",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/": "2026-12-01",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/": "2026-12-01",
@@ -112,6 +106,11 @@
     "https://manus.im/models": "2026-12-12",
     "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/10/29/accelerating-frontier-transformation-reshape-business-processes/": "2026-12-12",
     "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/": "2026-12-13",
-    "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/": "2026-12-13"
+    "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/": "2026-12-13",
+    "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction": "2026-12-14",
+    "https://seed.bytedance.com/en/models?view_from=homepage_tab": "2026-12-14",
+    "https://seed.bytedance.com/en/research?view_from=homepage_tab": "2026-12-14",
+    "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5": "2026-12-14",
+    "https://blogs.microsoft.com/blog/2026/09/16/microsofts-commitment-for-ai-in-education/": "2026-12-14"
   }
 }

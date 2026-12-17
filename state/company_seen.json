@@ -1,19 +1,5 @@
 {
   "seen": {
-    "https://mistral.ai/news/build-with-studio/": "2026-12-04",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/genie-4-in-gemini-api/": "2026-12-04",
-    "https://github.com/deepseek-ai/awesome-deepseek-integration/tree/main": "2026-12-04",
-    "https://status.deepseek.com/": "2026-12-04",
-    "https://mistral.ai/news/glm-5-4/": "2026-12-04",
-    "https://mistral.ai/news/keyrings-textorca-watermark/": "2026-12-04",
-    "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering/": "2026-12-04",
-    "https://www.minimax.io/blog/m4": "2026-12-04",
-    "https://mistral.ai/news/mistral-crash-dynamics/": "2026-12-04",
-    "https://mistral.ai/news/content-authenticity/": "2026-12-04",
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/": "2026-12-04",
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-disease-research/": "2026-12-04",
-    "https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/08/25/accelerating-ai-adoption-with-intelligent-discovery-in-microsoft-marketplace/": "2026-12-04",
-    "https://www.microsoft.com/en-us/microsoft-cloud/blog/2026/08/24/5-signals-of-trusted-ai-how-organizations-scale-ai-with-security-governance-and-observability/": "2026-12-04",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/": "2026-12-05",
     "https://www.minimax.io/blog/forge-v2": "2026-12-05",
     "https://www.kimi.com/code": "2026-12-05",
@@ -120,6 +106,19 @@
     "https://techcommunity.microsoft.com/blog/skills-hub-blog/this-is-hrs-moment-why-chief-people-officers-need-to-lead/4576050": "2026-12-17",
     "https://code.minimax.io/": "2026-12-17",
     "https://www.minimax.io/blog/m4-rl-mopd": "2026-12-17",
-    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/": "2026-12-17"
+    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/": "2026-12-17",
+    "https://mistral.ai/news/build-with-studio/": "2026-12-18",
+    "https://github.com/deepseek-ai/awesome-deepseek-integration/tree/main": "2026-12-18",
+    "https://status.deepseek.com/": "2026-12-18",
+    "https://mistral.ai/news/glm-5-4/": "2026-12-18",
+    "https://mistral.ai/news/keyrings-textorca-watermark/": "2026-12-18",
+    "https://mistral.ai/news/mistral-nvidia-ai-for-industrial-engineering/": "2026-12-18",
+    "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/": "2026-12-18",
+    "https://www.minimax.io/blog/m4": "2026-12-18",
+    "https://mistral.ai/news/mistral-5/": "2026-12-18",
+    "https://mistral.ai/news/mistral-crash-dynamics/": "2026-12-18",
+    "https://mistral.ai/news/content-authenticity/": "2026-12-18",
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": "2026-12-18",
+    "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": "2026-12-18"
   }
 }

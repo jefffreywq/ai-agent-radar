@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/": "2026-12-06",
-    "https://www.minimax.io/blog/finance-last-exam": "2026-12-06",
     "https://manus.im/integrations/slack": "2026-12-07",
     "https://manus.im/updates": "2026-12-07",
     "https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/list": "2026-12-07",
@@ -113,6 +111,13 @@
     "https://www.kimi.com/code": "2026-12-19",
     "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/": "2026-12-19",
     "https://www.minimax.io/blog/minimax-h3": "2026-12-19",
-    "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/": "2026-12-19"
+    "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/": "2026-12-19",
+    "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/": "2026-12-20",
+    "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/": "2026-12-20",
+    "https://www.zhipuai.cn/zh/research/156": "2026-12-20",
+    "https://www.zhipuai.cn/zh/research/155": "2026-12-20",
+    "https://www.zhipuai.cn/zh/research/145": "2026-12-20",
+    "https://zcode.z.ai/cn": "2026-12-20",
+    "https://www.minimax.io/blog/finance-last-exam": "2026-12-20"
   }
 }

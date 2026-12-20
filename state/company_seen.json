@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://manus.im/integrations/slack": "2026-12-07",
-    "https://manus.im/updates": "2026-12-07",
-    "https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/list": "2026-12-07",
-    "https://cloud.baidu.com/products/index.html": "2026-12-07",
     "https://api-docs.deepseek.com/updates/": "2026-12-08",
     "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/": "2026-12-08",
     "https://api-docs.deepseek.com/guides/build_a_chatbot/": "2026-12-08",
@@ -118,6 +114,10 @@
     "https://www.zhipuai.cn/zh/research/155": "2026-12-20",
     "https://www.zhipuai.cn/zh/research/145": "2026-12-20",
     "https://zcode.z.ai/cn": "2026-12-20",
-    "https://www.minimax.io/blog/finance-last-exam": "2026-12-20"
+    "https://www.minimax.io/blog/finance-last-exam": "2026-12-20",
+    "https://manus.im/integrations/slack": "2026-12-21",
+    "https://manus.im/updates": "2026-12-21",
+    "https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/list": "2026-12-21",
+    "https://cloud.baidu.com/products/index.html": "2026-12-21"
   }
 }

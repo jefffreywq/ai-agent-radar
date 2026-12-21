@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://api-docs.deepseek.com/updates/": "2026-12-08",
-    "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/": "2026-12-08",
-    "https://api-docs.deepseek.com/guides/build_a_chatbot/": "2026-12-08",
-    "https://api-docs.deepseek.com/guides/thinking_mode/": "2026-12-08",
-    "https://api-docs.deepseek.com/api/create-chat-completion/": "2026-12-08",
-    "https://api-docs.deepseek.com/quick_start/pricing/": "2026-12-08",
-    "https://api-docs.deepseek.com/quick_start/token_usage/": "2026-12-08",
-    "https://api-docs.deepseek.com/quick_start/rate_limit/": "2026-12-08",
-    "https://www.kimi.com/resources/kimi-brand": "2026-12-08",
-    "http://manus.im/blog/introducing-manus-2-0": "2026-12-08",
-    "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5": "2026-12-08",
     "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/": "2026-12-09",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/": "2026-12-09",
     "https://manus.im/features": "2026-12-09",
@@ -118,6 +107,17 @@
     "https://manus.im/integrations/slack": "2026-12-21",
     "https://manus.im/updates": "2026-12-21",
     "https://console.bce.baidu.com/qianfan/modelcenter/model/buildIn/list": "2026-12-21",
-    "https://cloud.baidu.com/products/index.html": "2026-12-21"
+    "https://cloud.baidu.com/products/index.html": "2026-12-21",
+    "https://api-docs.deepseek.com/updates/": "2026-12-22",
+    "https://api-docs.deepseek.com/guides/thinking_mode/": "2026-12-22",
+    "https://api-docs.deepseek.com/api/create-chat-completion/": "2026-12-22",
+    "https://api-docs.deepseek.com/quick_start/pricing/": "2026-12-22",
+    "https://api-docs.deepseek.com/quick_start/token_usage/": "2026-12-22",
+    "https://api-docs.deepseek.com/quick_start/rate_limit/": "2026-12-22",
+    "https://www.kimi.com/resources/kimi-brand": "2026-12-22",
+    "http://manus.im/blog/introducing-manus-2-0": "2026-12-22",
+    "https://blog.github.com/open-source/git/highlights-from-git-2-98/": "2026-12-22",
+    "https://seed.bytedance.com/en/blog/more-realistic-images-more-stable-editing-across-100-rounds-introducing-seedream-5-5": "2026-12-22",
+    "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/": "2026-12-22"
   }
 }

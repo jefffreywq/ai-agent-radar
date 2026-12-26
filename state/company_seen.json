@@ -1,7 +1,5 @@
 {
   "seen": {
-    "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/": "2026-12-13",
-    "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/": "2026-12-13",
     "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction": "2026-12-14",
     "https://seed.bytedance.com/en/models?view_from=homepage_tab": "2026-12-14",
     "https://seed.bytedance.com/en/research?view_from=homepage_tab": "2026-12-14",
@@ -113,6 +111,8 @@
     "https://www.minimax.io/news/minimax-speech-28": "2026-12-26",
     "https://agent.minimax.io/": "2026-12-26",
     "https://platform.minimax.io/console/home": "2026-12-26",
-    "https://manus.im/models": "2026-12-26"
+    "https://manus.im/models": "2026-12-26",
+    "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/": "2026-12-27",
+    "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/": "2026-12-27"
   }
 }

@@ -1,10 +1,5 @@
 {
   "seen": {
-    "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction": "2026-12-14",
-    "https://seed.bytedance.com/en/models?view_from=homepage_tab": "2026-12-14",
-    "https://seed.bytedance.com/en/research?view_from=homepage_tab": "2026-12-14",
-    "https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5": "2026-12-14",
-    "https://blogs.microsoft.com/blog/2026/09/16/microsofts-commitment-for-ai-in-education/": "2026-12-14",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/": "2026-12-15",
     "https://api-docs.deepseek.com/news/news261214/": "2026-12-15",
     "https://mistral.ai/news/mistral-multimodal-embed/": "2026-12-15",
@@ -113,6 +108,9 @@
     "https://platform.minimax.io/console/home": "2026-12-26",
     "https://manus.im/models": "2026-12-26",
     "https://blogs.microsoft.com/blog/2026/11/12/from-ai-ambition-to-business-impact/": "2026-12-27",
-    "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/": "2026-12-27"
+    "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/": "2026-12-27",
+    "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction": "2026-12-28",
+    "https://seed.bytedance.com/en/models?view_from=homepage_tab": "2026-12-28",
+    "https://seed.bytedance.com/en/research?view_from=homepage_tab": "2026-12-28"
   }
 }

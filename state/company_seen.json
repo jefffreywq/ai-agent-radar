@@ -1,14 +1,5 @@
 {
   "seen": {
-    "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/": "2026-12-15",
-    "https://api-docs.deepseek.com/news/news261214/": "2026-12-15",
-    "https://mistral.ai/news/mistral-multimodal-embed/": "2026-12-15",
-    "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production": "2026-12-15",
-    "https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control": "2026-12-15",
-    "https://www.minimax.io/blog/minimax-m31f": "2026-12-15",
-    "https://www.minimax.io/models/text/m3": "2026-12-15",
-    "https://www.minimax.io/blog": "2026-12-15",
-    "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/10/05/sovereign-ai-accelerate-innovation-with-control-and-choice/": "2026-12-15",
     "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/": "2026-12-16",
     "https://mistral.ai/news/voxtral-3/": "2026-12-16",
     "https://autoglm.zhipuai.cn/?channel=official": "2026-12-16",
@@ -111,6 +102,14 @@
     "https://blogs.microsoft.com/blog/2026/11/12/scaling-ai-value-without-losing-control-lessons-from-frontier-firms/": "2026-12-27",
     "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction": "2026-12-28",
     "https://seed.bytedance.com/en/models?view_from=homepage_tab": "2026-12-28",
-    "https://seed.bytedance.com/en/research?view_from=homepage_tab": "2026-12-28"
+    "https://seed.bytedance.com/en/research?view_from=homepage_tab": "2026-12-28",
+    "https://www.kimi.com/en/blog/kimi-k3-2-flash": "2026-12-29",
+    "https://mistral.ai/news/mistral-multimodal-embed/": "2026-12-29",
+    "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production": "2026-12-29",
+    "https://seed.bytedance.com/en/blog/introducing-seed3d-3-0-finer-detail-more-control": "2026-12-29",
+    "https://www.minimax.io/blog/minimax-m31f": "2026-12-29",
+    "https://www.minimax.io/models/text/m3": "2026-12-29",
+    "https://www.minimax.io/blog": "2026-12-29",
+    "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/": "2026-12-29"
   }
 }

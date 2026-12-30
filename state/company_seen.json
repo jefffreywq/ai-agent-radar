@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://techcommunity.microsoft.com/blog/skills-hub-blog/this-is-hrs-moment-why-chief-people-officers-need-to-lead/4576050": "2026-12-17",
-    "https://code.minimax.io/": "2026-12-17",
-    "https://www.minimax.io/blog/m4-rl-mopd": "2026-12-17",
-    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/": "2026-12-17",
     "https://mistral.ai/news/build-with-studio/": "2026-12-18",
     "https://github.com/deepseek-ai/awesome-deepseek-integration/tree/main": "2026-12-18",
     "https://status.deepseek.com/": "2026-12-18",
@@ -107,6 +103,16 @@
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/": "2026-12-30",
     "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/15/ai-for-small-businesses-start-small-grow-smart-stay-secure/": "2026-12-30",
     "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/14/accelerating-frontier-transformation-bend-the-curve-on-innovation/": "2026-12-30",
-    "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/": "2026-12-30"
+    "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/": "2026-12-30",
+    "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/": "2026-12-31",
+    "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/08/frontier-transformation-in-local-government-the-city-of-barrie/": "2026-12-31",
+    "https://autoglm.zhipuai.cn/?channel=official": "2026-12-31",
+    "https://autoglm.zhipuai.cn": "2026-12-31",
+    "https://manus.im/blog/collections/articles": "2026-12-31",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/this-is-hrs-moment-why-chief-people-officers-need-to-lead/4576050": "2026-12-31",
+    "https://bigmodel.cn": "2026-12-31",
+    "https://code.minimax.io/": "2026-12-31",
+    "https://www.minimax.io/blog/m4-rl-mopd": "2026-12-31",
+    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/": "2026-12-31"
   }
 }
